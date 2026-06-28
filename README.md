@@ -1,5 +1,5 @@
 # **Expected Value Odds Calculator**
-#### Authored by Roman Smith
+#### Authored by leeparnell74
 #### Powered by [The Odds API](https://the-odds-api.com/)  
 
 <br>
